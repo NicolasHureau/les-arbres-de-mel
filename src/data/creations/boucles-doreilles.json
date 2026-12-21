@@ -1,13 +1,13 @@
 {
-  "price": 26,
   "slug": "BO turquoises doré",
-  "featured": false,
-  "status": "available",
   "title": "Boucles d'oreilles ",
-  "images": [
-    "/images/creations/boucles-d-oreille-turquoises.jpg"
-  ],
   "description": "arbre de vie tissé main en acier inoxydable, turquoise",
-  "category": "bijoux",
-  "canOrder": true
+  "price": 26,
+  "status": "available",
+  "canOrder": true,
+  "featured": false,
+  "images": [
+    "/images/creations/design-sans-titre-3-.webp"
+  ],
+  "category": "bijoux"
 }
